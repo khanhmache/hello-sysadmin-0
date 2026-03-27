@@ -1,2 +1,1 @@
-# hello-sysadmin-0
-0
+Level 0 - Hello SysAdmin Project
